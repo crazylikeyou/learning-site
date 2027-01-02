@@ -1,0 +1,28 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[op amp] (op) at (5.2,0) {};
+  \coordinate (P) at ($(op.+)+(-2.4,0)$);
+  \draw (op.+) -- (P);
+  % three input branches to the bus at P
+  \draw (0,-1.1) node[left] {$v_{I1}$} to[R=$R_1$] ($(P)+(0,-0.8)$);
+  \draw (0,-1.8) node[left] {$v_{I2}$} to[R=$R_2$] ($(P)+(0,-1.5)$);
+  \draw (0,-2.5) node[left] {$v_{I3}$} to[R=$R_3$] ($(P)+(0,-2.2)$);
+  \draw ($(P)+(0,-2.2)$) -- (P);
+  % voltage follower feedback
+  \coordinate (fbl) at ([yshift=1.6cm]op.-);
+  \coordinate (fbr) at (op.out |- fbl);
+  \draw (op.out) -- (fbr) -- (fbl) -- (op.-);
+  \draw (op.out) -- ++(1.2,0) node[right] {$v_o$};
+  \fill (P) circle (1.4pt);
+  \fill ($(P)+(0,-1.5)$) circle (1.4pt);
+  \fill (op.-) circle (1.4pt);
+  \fill (op.out) circle (1.4pt);
+  \node[above left=2pt] at (op.-) {$v_-$};
+  \node[below left=2pt] at (op.+) {$v_+$};
+  \node[above] at (P) {$v_P$};
+\end{circuitikz}
+\end{document}

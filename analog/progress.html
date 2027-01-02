@@ -1,12 +1,12 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+﻿<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>模电 · 学习记录</title>
+<title>妯＄數 路 瀛︿範璁板綍</title>
 <link rel="stylesheet" href="../_shared/css/course.css">
 <style>.doc{margin:3rem 0;padding-top:1.5rem;border-top:1px solid var(--rule)}.doc h3{margin:1.6rem 0 .6rem;font-size:1.02rem;border:0;padding:0}pre.code{background:#f6f3ec;padding:.8rem 1rem;overflow:auto;font-size:.85rem}table.md{border-collapse:collapse;margin:1rem 0;font-size:.92rem}table.md td,table.md th{border-bottom:1px solid var(--rule);padding:.4rem .6rem;text-align:left}code{background:#f6f3ec;padding:.1rem .3rem;border-radius:2px}.back{font-size:.9rem}</style>
 </head><body>
-<p class="back"><a href="./">← 返回课程</a></p>
-<h1>模电 · 学习记录</h1>
-<p class="sub">任务说明、进度笔记、每次练习的错因分析。这部分随学习持续更新。</p>
+<p class="back"><a href="./">鈫?杩斿洖璇剧▼</a></p>
+<h1>妯＄數 路 瀛︿範璁板綍</h1>
+<p class="sub">浠诲姟璇存槑銆佽繘搴︾瑪璁般€佹瘡娆＄粌涔犵殑閿欏洜鍒嗘瀽銆傝繖閮ㄥ垎闅忓涔犳寔缁洿鏂般€?/p>
 <div class="doc">
 <h3>任务：课堂同步的模电学习与期末复习</h3>
 <h3>为什么学</h3>
@@ -46,7 +46,8 @@
 <div class="doc">
 <h3>工作笔记</h3>
 <h3>当前状态</h3>
-<p>更新日期：2026-11-04</p>
+<p>更新日期：2027-01-02</p>
+<p>学期进度已确认：课堂共讲到第 10 章；其中第 6、7、9 章只做概念介绍，第 2、3、4、5、8、10 章精学，第 11 章本学期未学。网站目前覆盖第 2、3 章、第 4 章开头的课堂同步课程，并已上线两套覆盖全学期的期末模拟卷（A 基础卷、B 中等卷）。</p>
 <p>第 2 章“运算放大器”已由课堂覆盖。课堂范围包括：理想运放与负反馈、电压跟随器、反相和同相放大、加法与减法、积分与微分，以及实际运放的非理想特性。</p>
 <p>已根据上述范围整理两节复习课：</p>
 <ul>
@@ -99,9 +100,20 @@
 <li>旧电路课程没有受控源，而模电小信号模型必须使用受控源。</li>
 </ul>
 <h3>下一步</h3>
-<p>1. 完成第 3 章三节课程后的习题，并记录每题错因。</p>
-<p>2. 重点验证“先断开二极管”的状态判断、恒压降模型、小信号电阻和波形推导。</p>
-<p>3. 回炉第 2 章中虚短成立条件、相量/微分关系及非理想限制，避免章节间隔遗忘。</p>
+<p>1. 用户完成模拟卷 A、B 后，按题批改并把错题归入概念、模型、计算、读图四类，再决定补课优先级。</p>
+<p>2. 若后续找到后半学期课堂笔记，再按批次补齐第 4 章后半、第 5、8、10 章，并为第 6、7、9 章做概念速览。</p>
+<p>3. 把学习辅导书当作检索与核对资料：按章节定位重点、疑难解答和对应习题，公式和图必须回原页或原教材核对。</p>
+<h3>期末模拟卷</h3>
+<p>2027-01-02 已根据用户提供的 16 道课后作业题、辅导书 OCR 索引与相似题，编制两套 100 分期末模拟卷并上线课程网站：</p>
+<ul>
+<li><code>exams/mock-a-basic.html</code>：基础卷。选择题、填空题以概念和作业简单题为主；大题覆盖运放、二极管、MOSFET 共源放大、BJT 放大、反馈组态与文氏桥振荡器。</li>
+<li><code>exams/mock-b-medium.html</code>：中等卷。增加多步分析、模型切换、极性判断和综合计算；大题覆盖同相求和、二极管限幅波形、分压偏置共射放大、源极跟随器、反馈极性改正与一阶有源低通滤波。</li>
+<li>两套卷均附独立参考答案与评分标准，覆盖第 1–10 章；第 6、7、9 章按概念层面考查。</li>
+<li>试卷用图 14 幅全部为课程自有 <code>circuitikz</code> 源文件与 PNG，存放在 <code>assets/exams/circuitikz/</code>，含 <code>build.ps1</code>。</li>
+</ul>
+<h3>学习辅导书归档与 OCR</h3>
+<p>2027-01-02 已把用户提供的《电子技术基础·模拟部分（第7版）学习辅导与习题解答》（康华光、张林）归档到 <code>E:\G\learning\模电学习\01-教材与资料\</code>。该书 41.42 MB、308 个 PDF 页，是无文字层的扫描版。</p>
+<p>已用本机 Windows OCR（zh-Hans-CN）离线识别全部 308 页，按章切分并清理中文间空格，输出到 <code>E:\G\learning\模电学习\01-教材与资料\辅导书OCR\</code>；章节与 PDF 页码对应关系见 <code>E:\G\learning\模电学习\01-教材与资料\辅导书章节索引.md</code>。OCR 文本只用于检索定位，公式、上下标、电路图必须回到 PDF 原页核对；辅导书原文和解答不上传到公开网站。</p>
 <h3>第 2 章掌握判据</h3>
 <ul>
 <li>能在使用虚短、虚断前说明负反馈和线性区条件。</li>
@@ -447,6 +459,83 @@
 </ul>
 <h3>边界</h3>
 <p>本次笔记没有给出 MOSFET 偏置电路、完整电流方程或放大增益推导，因此课程没有提前展开这些内容。</p>
+
+</div>
+<div class="doc">
+<h3>0010 · 辅导书归档与离线 OCR</h3>
+<h3>日期</h3>
+<p>2027-01-02</p>
+<h3>资料来源</h3>
+<p>用户提供：《电子技术基础 模拟部分（第7版）学习辅导与习题解答》（康华光、张林）</p>
+<ul>
+<li>原始路径：<code>D:\PD\电子技术基础 模拟部分(第7版) 学习辅导与习题解答 (康华光,张林).pdf</code></li>
+<li>归档副本：<code>E:\G\learning\模电学习\01-教材与资料\电子技术基础 模拟部分(第7版) 学习辅导与习题解答 (康华光,张林).pdf</code></li>
+</ul>
+<h3>文件检查</h3>
+<ul>
+<li>41.42 MB，308 个 PDF 页</li>
+<li>扫描版，无文字层，每页一张图</li>
+<li>PDF 页与书页码的关系：PDF 页 = 书页码 + 5</li>
+</ul>
+<h3>本次完成</h3>
+<ul>
+<li>用 200 dpi 灰度把 308 页逐页渲染到临时目录，再逐页删除图象对象，控制内存占用。</li>
+<li>用本机 Windows OCR（zh-Hans-CN）离线识别全部页面：308 页无识别异常，用时约 44 秒，原始文本约 58 万字符。</li>
+<li>清理中文之间多余空格，并按 13 个部分（前言目录、第 0–11 章）切分。</li>
+<li>OCR 文本保存到 <code>E:\G\learning\模电学习\01-教材与资料\辅导书OCR\</code>，主文件为 <code>辅导书OCR全文.txt</code>。</li>
+<li>章节页码对应与详细目录整理到 <code>E:\G\learning\模电学习\01-教材与资料\辅导书章节索引.md</code>。</li>
+<li>识别工具保存到 <code>辅导书OCR\_工具\</code>。</li>
+</ul>
+<h3>学期范围确认</h3>
+<ul>
+<li>学到第 10 章；第 11 章本学期未学。</li>
+<li>精学：第 2、3、4、5、8、10 章。</li>
+<li>仅概念：第 6、7、9 章。</li>
+</ul>
+<h3>质量边界</h3>
+<p>中文正文可用于检索和定位；公式、上下标、符号、表格、电路图的 OCR 结果不可直接引用。后续出题、写课或答疑涉及公式时，必须回到 PDF 对应页核对，或改用重新推导与 <code>circuitikz</code> 重绘。</p>
+<p>辅导书原文和习题解答只保存在本地供个人复习，不上传到公开的 GitHub Pages 网站。</p>
+
+</div>
+<div class="doc">
+<h3>0011 · 期末模拟卷 A/B</h3>
+<h3>日期</h3>
+<p>2027-01-02</p>
+<h3>依据</h3>
+<ul>
+<li>学期范围：第 1–10 章；第 2、3、4、5、8、10 章精学，第 6、7、9 章概念层面，第 11 章未学。</li>
+<li>用户提供的 16 道课后作业题（<code>E:\G\learning\模电学习\03-习题与错题\本学期作业清单.md</code>）。</li>
+<li>《电子技术基础·模拟部分（第7版）学习辅导与习题解答》OCR 索引与原页核对。</li>
+</ul>
+<h3>交付</h3>
+<h3>试卷</h3>
+<ul>
+<li><code>exams/mock-a-basic.html</code>：基础卷，100 分，120 分钟。</li>
+<li><code>exams/mock-b-medium.html</code>：中等卷，100 分，120 分钟。</li>
+<li><code>exams/mock-a-basic-answers.html</code>、<code>exams/mock-b-medium-answers.html</code>：分步答案与评分标准。</li>
+<li><code>exams/index.html</code>：模拟卷入口；<code>index.html</code> 首页已加入模拟卷板块并更新整学期进度。</li>
+</ul>
+<h3>结构</h3>
+<ul>
+<li>选择题 10 题 × 2 分 = 20 分，覆盖第 1–10 章概念和简单作业题。</li>
+<li>填空题 10 题 × 2 空 × 1 分 = 20 分，覆盖第 1–8 章及第 10 章简单计算与概念。</li>
+<li>计算分析题 6 题 × 10 分 = 60 分，两套卷均覆盖第 2、3、4、5、8、10 章的核心题型。</li>
+</ul>
+<h3>图</h3>
+<ul>
+<li>基础卷 8 幅：反相、同相、反相求和、二极管充电、MOSFET 共源放大、BJT 放大、MOSFET 反馈、文氏桥振荡。</li>
+<li>中等卷 6 幅：同相三输入求和、二极管斜坡限幅、分压偏置共射放大、源极跟随器、正反馈错误接法、一阶有源低通滤波。</li>
+<li>全部为 <code>circuitikz</code> 源码 + PNG，放于 <code>assets/exams/circuitikz/</code>，可用同目录 <code>build.ps1</code> 重建。</li>
+</ul>
+<h3>验证</h3>
+<ul>
+<li>14 个 <code>.tex</code> 文件均由 XeLaTeX 成功编译，260 dpi 输出 PNG。</li>
+<li>逐张检查了电源极性、二极管方向、反馈连线、标签与支路是否清晰；修正了 MOSFET 放大电路的输入源画法和文氏桥 RC 分支重叠。</li>
+<li>两套试卷与答案页共 495 个公式经 KaTeX 逐条解析，0 个语法错误。</li>
+<li>用 Edge 无头渲染检查了四张页面与入口页，确认选项、公式、插图显示正常。</li>
+</ul>
+<h3>边界</h3>
+<p>模拟卷为原创数据题与作业变式题，不是往年真题；第 6、7、9 章按概念考查，不扩展计算难度。</p>
 
 </div>
 </body></html>

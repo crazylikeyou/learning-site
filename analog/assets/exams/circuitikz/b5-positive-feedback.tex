@@ -1,0 +1,23 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[op amp] (op) at (5.2,0) {};
+  % input to inverting input
+  \draw ([xshift=-3.2cm]op.-) node[left] {$v_i$} -- (op.-);
+  % positive feedback network to non-inverting input
+  \draw (op.+) -- ++(-2.2,0) coordinate (P);
+  \draw (P) -- ++(-1.2,0) coordinate (r1t) to[R=$R_1$] ++(0,-1.6) node[ground] {};
+  \draw (op.out) -- ++(1.2,0) coordinate (out) node[right] {$v_o$};
+  \coordinate (fbr) at ($(out)+(0,-2.7)$);
+  \coordinate (fbl) at ($(P)+(0,-2.7)$);
+  \draw (out) -- (fbr) to[R=$R_f$] (fbl) -- (P);
+  \fill (P) circle (1.4pt);
+  \fill (op.-) circle (1.4pt);
+  \fill (op.out) circle (1.4pt);
+  \node[above left=2pt] at (op.-) {$v_-$};
+  \node[below left=2pt] at (op.+) {$v_+$};
+\end{circuitikz}
+\end{document}

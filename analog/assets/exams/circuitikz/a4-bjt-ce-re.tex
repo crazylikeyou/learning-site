@@ -1,0 +1,15 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.80,sources/scale=0.82,bipoles/length=1.18cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[npn] (Q) at (3.2,1.6) {};
+  \draw (Q.C) to[R=$R_c$] ++(0,1.8) node[above] {$+V_{CC}$};
+  \draw (Q.E) to[R=$R_e$] ++(0,-1.8) node[below] {$-V_{EE}$};
+  \draw (Q.C) -- ++(1.5,0) node[right] {$v_o$};
+  \draw (Q.B) -- ++(-1.2,0) coordinate (bn)
+    to[V,l=$v_s$] ($(bn)+(0,-1.7)$) node[ground] {};
+  \fill (Q.C) circle (1.4pt);
+\end{circuitikz}
+\end{document}

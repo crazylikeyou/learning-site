@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模拟卷 B（中等卷）参考答案与评分标准</title>
+<link rel="stylesheet" href="../../_shared/css/course.css">
+<link rel="stylesheet" href="../../_shared/katex/katex.min.css">
+<script defer src="../../_shared/katex/katex.min.js"></script>
+<script defer src="../../_shared/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  renderMathInElement(document.body, {
+    delimiters: [
+      { left: "$$", right: "$$", display: true },
+      { left: "\\[", right: "\\]", display: true },
+      { left: "\\(", right: "\\)", display: false },
+      { left: "$", right: "$", display: false }
+    ],
+    throwOnError: false
+  });
+});
+</script>
+<style>
+  body { max-width: 50rem; }
+  .notice { margin: 1.4rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #faf7f1; font-size: .95rem; }
+  table.key { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  table.key th, table.key td { border: 1px solid var(--rule); padding: .42rem .5rem; text-align: center; }
+  table.key th { background: #f7f3eb; }
+  .sol { margin: 1.6rem 0; padding: 1rem 1.2rem; border: 1px solid var(--rule); background: #fff; }
+  .sol h3 { margin: 0 0 .6rem; font-size: 1.02rem; }
+  .steps p { margin: .45rem 0; }
+  .pts { color: var(--muted); font-size: .9rem; }
+  .ex { margin: .4rem 0 .8rem 1.2rem; padding-left: .8rem; border-left: 2px solid var(--rule); }
+  @media print { body { max-width: none; padding: 0; } .no-print { display: none; } }
+</style>
+</head>
+<body>
+<p class="back no-print"><a href="mock-b-medium.html">← 返回模拟卷 B（中等卷）</a> · <a href="../">返回模电课程</a></p>
+
+<h1>模拟卷 B（中等卷）参考答案与评分标准</h1>
+<p class="sub">满分 100 分 · 选择题 20 分 + 填空题 20 分 + 计算分析题 60 分</p>
+
+<div class="notice">先独立完成并检查，再对照本页。计算题只要方法正确、关键步骤完整，中间舍入误差不扣分；只写结果无过程酌情扣分。第 23 题用戴维南等效法，按精确式计算结果如下。</div>
+
+<h2>一、选择题（每题 2 分，共 20 分）</h2>
+<table class="key">
+  <tr><th>题号</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+  <tr><th>答案</th><td>B</td><td>B</td><td>B</td><td>C</td><td>B</td><td>B</td><td>B</td><td>A</td><td>C</td><td>B</td></tr>
+</table>
+<div class="ex">
+  <p><strong>要点：</strong>1. \(A_{vL}=1000\times\dfrac{1}{1+1}=500\)。2. 理想输出 \(10\times1.5=15\,\mathrm V\) 超过正电源，实际饱和在约 \(+12\,\mathrm V\)，此时虚短不再成立。4. \(v_{GS}-V_{TN}=2\,\mathrm V\)，\(i_D=1\times2^2=4\,\mathrm{mA}\)。5. \(V_{BE}=0.7\,\mathrm V\) 正偏，\(V_{BC}=V_B-V_C=-3.3\,\mathrm V\) 反偏，为放大区。6. 一阶低通在 \(f_H\) 处下降 \(3\,\mathrm{dB}\)，\(60-3=57\,\mathrm{dB}\)。8. 电压串联负反馈：串联使 \(R_i\) 增大，电压取样使 \(R_o\) 减小。</p>
+</div>
+
+<h2>二、填空题（每空 1 分，共 20 分）</h2>
+<table class="key">
+  <tr><th>题号</th><th>第 1 空</th><th>第 2 空</th></tr>
+  <tr><td>11</td><td>\(500\)</td><td>\(54\)</td></tr>
+  <tr><td>12</td><td>\(+0.5\)</td><td>否</td></tr>
+  <tr><td>13</td><td>\(13\)</td><td>小</td></tr>
+  <tr><td>14</td><td>\(9\)</td><td>可变电阻（线性）</td></tr>
+  <tr><td>15</td><td>\(3.0\)</td><td>\(3.03\)（或 \(3.025\)）</td></tr>
+  <tr><td>16</td><td>\(\dfrac1{2\pi RC}\)</td><td>\(3\)</td></tr>
+  <tr><td>17</td><td>\(6\)</td><td>\(1200\)（或 \(1.2\,\mathrm V\)）</td></tr>
+  <tr><td>18</td><td>\(50\)</td><td>不变</td></tr>
+  <tr><td>19</td><td>导通（不截止）</td><td>交越</td></tr>
+  <tr><td>20</td><td>\(\dfrac13\)</td><td>\(3\)</td></tr>
+</table>
+<div class="ex">
+  <p>11：\(A_{vL}=1000\times\dfrac{2}{2+2}=500\)；\(20\lg500\approx54\,\mathrm{dB}\)。</p>
+  <p>12：\(A_v=-R_f/R_1=-5\)，\(v_o=-5\times(-0.1)=+0.5\,\mathrm V\)，未超过 \(\pm15\,\mathrm V\)，不饱和。</p>
+  <p>13：\(r_d=V_T/I_{DQ}=26\,\mathrm{mV}/2\,\mathrm{mA}=13\,\Omega\)；\(I_{DQ}\) 增大时 \(r_d\) 减小。</p>
+  <p>14：饱和区 \(i_D=K_n(v_{GS}-V_{TN})^2=1\times(4-1)^2=9\,\mathrm{mA}\)。但 \(v_{DS}=1\,\mathrm V&lt;v_{GS}-V_{TN}=3\,\mathrm V\)，实际在可变电阻区，不能真的取 \(9\,\mathrm{mA}\)。</p>
+  <p>15：\(I_C=\beta I_B=120\times25\,\mu\mathrm A=3.0\,\mathrm{mA}\)；\(I_E=I_C+I_B=3.025\,\mathrm{mA}\approx3.03\,\mathrm{mA}\)。</p>
+  <p>17：\(u_{id}=u_{I1}-u_{I2}=6\,\mathrm{mV}\)，\(u_o=A_{ud}u_{id}=200\times6\,\mathrm{mV}=1200\,\mathrm{mV}\)。</p>
+  <p>18：深度负反馈 \(A_{uf}\approx1/F=50\)；闭环增益主要由反馈网络决定，开环增益变化 20% 时闭环增益基本不变。</p>
+</div>
+
+<h2>三、计算与分析题（每题 10 分，共 60 分）</h2>
+
+<div class="sol">
+  <h3>21. 同相输入加法电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 理想运放输入电流为零，且输出与反相端相连，构成电压跟随器，故 \(v_o=v_P\)。对同相端 P 列 KCL：\[\frac{v_P-v_{I1}}{R_1}+\frac{v_P-v_{I2}}{R_2}+\frac{v_P-v_{I3}}{R_3}=0.\] 两边乘 \(R_1R_2R_3\)，整理得 \[v_o=v_P=\frac{R_2R_3v_{I1}+R_1R_3v_{I2}+R_1R_2v_{I3}}{R_1R_2+R_2R_3+R_3R_1}.\]<span class="pts">（列方程 2 分，整理 2 分）</span></p>
+    <p><strong>(2)</strong> \(R_1=10\,\mathrm{k\Omega}\)，\(R_2=R_3=20\,\mathrm{k\Omega}\) 时，三个权重分别为 \(0.5、0.25、0.25\)，故 \[v_o=0.5\times1+0.25\times2+0.25\times4=0.5+0.5+1=2.0\,\mathrm V.\]<span class="pts">（3 分）</span></p>
+    <p><strong>(3)</strong> 当 \(R_1=R_2=R_3=R\) 时，\[v_o=\frac{v_{I1}+v_{I2}+v_{I3}}{3},\] 实现三输入求平均（同相加法器）。给定输入时 \(v_o=(1+2+3)/3=2.0\,\mathrm V\)。<span class="pts">（3 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>22. 二极管限幅电路与波形（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 二极管理想，正向压降为零。当 \(v_I&lt;4\,\mathrm V\) 时，D 反向偏置而截止，回路无电流，R₂ 上无压降，故 \(v_O=E=4\,\mathrm V\)。当 \(v_I\ge4\,\mathrm V\) 时，D 正向导通，电流由 \(v_I\) 经 \(R_1、R_2\) 流向 4 V 参考源，\[v_O=4+\frac{R_2}{R_1+R_2}(v_I-4)=4+\frac23(v_I-4)=\frac23v_I+\frac43\,\mathrm V.\]<span class="pts">（4 分）</span></p>
+    <p><strong>(2)</strong> 输入斜率 \(k=12\,\mathrm V/6\,\mathrm{ms}=2\,\mathrm{V/ms}\)。转折发生在 \(v_I=4\,\mathrm V\)，即 \(t=2\,\mathrm{ms}\)。因此：\(0\le t\le2\,\mathrm{ms}\) 时 \(v_O=4\,\mathrm V\)；\(2\,\mathrm{ms}\le t\le6\,\mathrm{ms}\) 时 \(v_O(t)=4+\dfrac23(2t-4)\)（\(t\) 以 ms 计）。关键点：\((0,4\,\mathrm V)\)、\((2\,\mathrm{ms},4\,\mathrm V)\)、\((6\,\mathrm{ms},\frac{28}{3}\,\mathrm V\approx9.33\,\mathrm V)\)。波形先水平，后线性上升。<span class="pts">（3 分）</span></p>
+    <p><strong>(3)</strong> 恒压降模型 \(V_D=0.7\,\mathrm V\) 时，导通条件为 \(v_I\ge E+V_D=4.7\,\mathrm V\)，转折时刻 \(t=4.7/2=2.35\,\mathrm{ms}\)。导通后 \[v_O=4+\frac23(v_I-4.7).\] 在 \(t=6\,\mathrm{ms}\)（\(v_I=12\,\mathrm V\)）时 \[v_O=4+\frac23(12-4.7)=4+4.87=8.87\,\mathrm V.\]<span class="pts">（3 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>23. 分压式偏置共射放大电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 基极偏置戴维南等效：\[V_{BB}=V_{CC}\frac{R_{b2}}{R_{b1}+R_{b2}}=12\times\frac{30}{60+30}=4\,\mathrm V,\] \[R_b=R_{b1}\parallel R_{b2}=60\parallel30=20\,\mathrm{k\Omega}.\] 输入回路：\[I_{EQ}=\frac{V_{BB}-V_{BEQ}}{R_e+R_b/(1+\beta)}=\frac{4-0.7}{2\,\mathrm{k\Omega}+20\,\mathrm{k\Omega}/101}\approx1.50\,\mathrm{mA}.\] \[I_{BQ}=\frac{I_{EQ}}{1+\beta}\approx\frac{1.50\,\mathrm{mA}}{101}\approx14.9\,\mu\mathrm A,\qquad I_{CQ}=\beta I_{BQ}\approx1.49\,\mathrm{mA}.\] \[V_{CEQ}=V_{CC}-I_{CQ}R_c-I_{EQ}R_e\approx12-1.49\times3-1.50\times2\approx4.54\,\mathrm V.\]<span class="pts">（\(V_{BB},R_b\) 2 分，各量结果 2 分）</span></p>
+    <p><strong>(2)</strong> \[r_{be}=r_{bb'}+(1+\beta)\frac{V_T}{I_{EQ(\mathrm{mA})}}\,\Omega\approx200+101\times\frac{26}{1.50}\approx1.95\,\mathrm{k\Omega}.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(3)</strong> 中频时 \(C_e\) 将发射极交流短路，\(R_c\parallel R_L=3\parallel6=2\,\mathrm{k\Omega}\)。\[A_v=-\frac{\beta(R_c\parallel R_L)}{r_{be}}\approx-\frac{100\times2\,\mathrm{k\Omega}}{1.95\,\mathrm{k\Omega}}\approx-103.\] \[R_i=R_{b1}\parallel R_{b2}\parallel r_{be}=20\,\mathrm{k\Omega}\parallel1.95\,\mathrm{k\Omega}\approx1.78\,\mathrm{k\Omega},\] \[R_o\approx R_c=3\,\mathrm{k\Omega}.\]<span class="pts">（\(A_v\) 2 分，\(R_i、R_o\) 各 1 分）</span></p>
+    <p class="pts">若采用近似式 \(V_B\approx V_{BB}\) 且忽略基极电流对偏置内阻的影响，会得到 \(I_{EQ}\approx1.65\,\mathrm{mA}\)、\(A_v\approx-112\)、\(R_i\approx1.64\,\mathrm{k\Omega}\)，数值略有差异；本题明确用戴维南等效法，以上述结果为准。</p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>24. 源极跟随器（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 漏极为交流地、信号从栅极输入、从源极输出，为<strong>共漏极放大电路（源极跟随器）</strong>。它的电压增益略小于 1，输入电阻很高、输出电阻很低，常作输出缓冲级，以提高带负载能力、隔离前后级。<span class="pts">（2 分）</span></p>
+    <p><strong>(2)</strong> \[g_m=2\sqrt{K_nI_{DQ}}=2\sqrt{1\times1}\,\mathrm{mS}=2\,\mathrm{mS}.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(3)</strong> 恒流源交流等效电阻为无穷大，交流通路中源极只接负载 \(R_L\)：\[A_v=\frac{g_mR_L}{1+g_mR_L}=\frac{2\times3}{1+2\times3}=\frac67\approx0.857.\]<span class="pts">（3 分）</span></p>
+    <p><strong>(4)</strong> 栅极几乎不取电流，\(R_i\approx R_G=1\,\mathrm{M\Omega}\)；从源极看入的输出电阻 \(R_o\approx1/g_m=0.5\,\mathrm{k\Omega}=500\,\Omega\)（不含 \(R_L\)）。<span class="pts">（3 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>25. 反馈极性判断与改正（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 不能。输入信号加在反相端 \((-)\)，而反馈网络 \(R_f、R_1\) 接在同相端 \((+)\)；输出变化经反馈网络送回同相端，使净输入增强，属于<strong>正反馈</strong。理想运放会被推入正、负饱和区，不能稳定工作在线性区，也就不能实现稳定的同相 100 倍放大。<span class="pts">（3 分）</span></p>
+    <p><strong>(2)</strong> 把运放的同相端、反相端对调：输入 \(v_i\) 改接到同相端 \((+)\)，反馈网络 \(R_f、R_1\) 的中点改接到反相端 \((-)\)，\(R_f\) 仍跨接在输出和反相端之间，\(R_1\) 接反相端到地。此时构成<strong>电压串联负反馈</strong>。<span class="pts">（2 分）</span></p>
+    <p><strong>(3)</strong> 改正后为同相比例电路。深度负反馈下反馈系数 \(F=\dfrac{R_1}{R_1+R_f}=\dfrac1{100}=0.01\)，故 \[A_{uf}\approx\frac1F=1+\frac{R_f}{R_1}=100.\] 电压串联负反馈使输入电阻增大（理想运放时趋于无穷大），输出电阻减小（理想运放时趋于零）。<span class="pts">（3 分）</span></p>
+    <p><strong>(4)</strong> 要求 \(A_{uf}=1+\dfrac{R_f}{R_1}=50\)，\(R_1=1\,\mathrm{k\Omega}\)，则 \[R_f=(50-1)R_1=49\,\mathrm{k\Omega}.\]<span class="pts">（2 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>26. 一阶有源滤波电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 输入经 \(R_1\) 接反相端，反馈支路为 \(R_2\parallel C\)；低频时电容近似开路，增益由 \(-R_2/R_1\) 决定；高频时电容容抗减小使反馈阻抗减小，增益下降。因此是<strong>一阶有源低通滤波电路</strong>（反相输入）。<span class="pts">（2 分）</span></p>
+    <p><strong>(2)</strong> 反馈阻抗 \[Z_f(s)=R_2\parallel\frac1{sC}=\frac{R_2}{1+sR_2C}.\] 理想运放反相端虚地，\[A_v(s)=\frac{V_o(s)}{V_i(s)}=-\frac{Z_f(s)}{R_1}=-\frac{R_2}{R_1}\cdot\frac1{1+sR_2C}.\] 代入 \(s=j\omega\)：\[A_v(j\omega)=-\frac{R_2}{R_1}\cdot\frac1{1+j\omega R_2C}.\]<span class="pts">（4 分）</span></p>
+    <p><strong>(3)</strong> 通带电压增益 \[A_{vM}=-\frac{R_2}{R_1}=-\frac{20}{10}=-2\quad(\text{幅度 }2).\] 截止角频率 \[\omega_c=\frac1{R_2C}=\frac1{20\times10^3\times0.01\times10^{-6}}=5000\,\mathrm{rad/s},\] \[f_c=\frac{\omega_c}{2\pi}\approx796\,\mathrm{Hz}.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(4)</strong> 在 \(f=f_c\) 时，一阶低通的
+    \[|A_v(j\omega_c)|=\frac{|A_{vM}|}{\sqrt{1+1}}=\frac{2}{\sqrt2}\approx1.41,\]
+    相对通带下降 \(20\lg\dfrac1{\sqrt2}=-3\,\mathrm{dB}\)。<span class="pts">（2 分）</span></p>
+  </div>
+</div>
+
+<p class="foot no-print"><a href="mock-b-medium.html">← 返回试卷</a> · <a href="mock-a-basic.html">查看模拟卷 A（基础卷）</a></p>
+</body>
+</html>

@@ -1,0 +1,31 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,sources/scale=0.80,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[nmos] (M) at (4.3,1.7) {};
+  % drain load
+  \draw (M.D) to[R=$R_d$] ++(0,1.8) node[above] {$+V_{DD}$};
+  % gate bias and input
+  \draw (M.G) -- (2.3,1.7) coordinate (g);
+  \draw (g) to[R=$R_g$] (2.3,0) node[ground] {};
+  \draw (0,1.7) to[V,l_=$v_s$] (0,0) node[ground] {};
+  \draw (0,1.7) to[R=$R_{si}$] (1.2,1.7) coordinate (vi)
+    to[C=$C_1$] (g);
+  \node[above] at (vi) {$v_i$};
+  % source resistor, current source and bypass capacitor
+  \draw (M.S) to[R=$R_s$] ++(0,-1.45) coordinate (snode);
+  \draw (snode) to[I,l_=$1\,\mathrm{mA}$] ++(0,-1.55) node[below] {$-V_{SS}$};
+  \draw (snode) -- ++(1.95,0) to[C=$C_s$] ++(0,-1.55) node[ground] {};
+  % output
+  \draw (M.D) -- ++(1.25,0) to[C=$C_2$] ++(1.35,0) coordinate (vo);
+  \draw (vo) -- ++(0.6,0) node[right] {$v_o$};
+  \draw (vo) to[R=$R_L$] ++(0,-1.55) node[ground] {};
+  % body tied to source
+  \draw (M.B) -- ++(0.45,0) |- (M.S);
+  \fill (M.D) circle (1.4pt);
+  \fill (snode) circle (1.4pt);
+  \fill (vo) circle (1.4pt);
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模拟卷 A（基础卷）参考答案与评分标准</title>
+<link rel="stylesheet" href="../../_shared/css/course.css">
+<link rel="stylesheet" href="../../_shared/katex/katex.min.css">
+<script defer src="../../_shared/katex/katex.min.js"></script>
+<script defer src="../../_shared/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  renderMathInElement(document.body, {
+    delimiters: [
+      { left: "$$", right: "$$", display: true },
+      { left: "\\[", right: "\\]", display: true },
+      { left: "\\(", right: "\\)", display: false },
+      { left: "$", right: "$", display: false }
+    ],
+    throwOnError: false
+  });
+});
+</script>
+<style>
+  body { max-width: 50rem; }
+  .notice { margin: 1.4rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #faf7f1; font-size: .95rem; }
+  table.key { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  table.key th, table.key td { border: 1px solid var(--rule); padding: .42rem .5rem; text-align: center; }
+  table.key th { background: #f7f3eb; }
+  .sol { margin: 1.6rem 0; padding: 1rem 1.2rem; border: 1px solid var(--rule); background: #fff; }
+  .sol h3 { margin: 0 0 .6rem; font-size: 1.02rem; }
+  .steps p { margin: .45rem 0; }
+  .pts { color: var(--muted); font-size: .9rem; }
+  .ex { margin: .4rem 0 .8rem 1.2rem; padding-left: .8rem; border-left: 2px solid var(--rule); }
+  @media print { body { max-width: none; padding: 0; } .no-print { display: none; } }
+</style>
+</head>
+<body>
+<p class="back no-print"><a href="mock-a-basic.html">← 返回模拟卷 A（基础卷）</a> · <a href="../">返回模电课程</a></p>
+
+<h1>模拟卷 A（基础卷）参考答案与评分标准</h1>
+<p class="sub">满分 100 分 · 选择题 20 分 + 填空题 20 分 + 计算分析题 60 分</p>
+
+<div class="notice">先独立完成并检查，再对照本页。计算题只要方法正确、关键步骤完整，中间舍入误差不扣分；只写结果无过程酌情扣分。</div>
+
+<h2>一、选择题（每题 2 分，共 20 分）</h2>
+<table class="key">
+  <tr><th>题号</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+  <tr><th>答案</th><td>B</td><td>B</td><td>C</td><td>A</td><td>B</td><td>B</td><td>A</td><td>B</td><td>B</td><td>B</td></tr>
+</table>
+<div class="ex">
+  <p><strong>要点：</strong>1. 电压放大希望 \(R_i\) 大、\(R_o\) 小。2. 负反馈且线性区才有“虚短、虚断”。4. 增强型 NMOS 需 \(v_{GS}&gt;V_{TN}\) 才形成沟道。6. 低频看耦合/旁路电容，高频看极间/分布电容。9. 乙类互补管在过零附近都不导通，产生交越失真。10. 比较器通常开环或正反馈，输出为高、低电平。</p>
+</div>
+
+<h2>二、填空题（每空 1 分，共 20 分）</h2>
+<table class="key">
+  <tr><th>题号</th><th>第 1 空</th><th>第 2 空</th></tr>
+  <tr><td>11</td><td>\(250\)</td><td>小</td></tr>
+  <tr><td>12</td><td>大</td><td>小</td></tr>
+  <tr><td>13</td><td>\(-2\)</td><td>\(10\)</td></tr>
+  <tr><td>14</td><td>\(4.3\)</td><td>\(5\)</td></tr>
+  <tr><td>15</td><td>饱和（恒流）</td><td>可变电阻（线性）</td></tr>
+  <tr><td>16</td><td>\(2.0\)</td><td>\(2.02\)</td></tr>
+  <tr><td>17</td><td>\(4\)</td><td>\(8\)</td></tr>
+  <tr><td>18</td><td>\(1/F\)</td><td>\(100\)</td></tr>
+  <tr><td>19</td><td>\(78.5\%\)</td><td>甲乙（AB）</td></tr>
+  <tr><td>20</td><td>\(\dfrac{1}{2\pi RC}\)</td><td>\(\dfrac{1}{\sqrt2}\approx0.707\)</td></tr>
+</table>
+<div class="ex">
+  <p>11：\(V_o=V_{oc}\dfrac{R_L}{R_o+R_L}\)，即 \(1.6=2\times\dfrac{1}{R_o+1}\)（\(R_o\) 以 \(\mathrm{k\Omega}\) 计），得 \(R_o=0.25\,\mathrm{k\Omega}=250\,\Omega\)。</p>
+  <p>13：\(A_v=-R_f/R_1=-10\)，\(v_o=-10\times0.2=-2\,\mathrm V\)；反相端为虚地，输入电阻约为 \(R_1=10\,\mathrm{k\Omega}\)。</p>
+  <p>14：\((5-0.7)/1\,\mathrm{k\Omega}=4.3\,\mathrm{mA}\)；理想模型 \(5/1\,\mathrm{k\Omega}=5\,\mathrm{mA}\)。</p>
+  <p>15：\(v_{GS}-V_{TN}=2\,\mathrm V\)。\(v_{DS}=4\,\mathrm V\ge2\,\mathrm V\) 为饱和区；\(0.5\,\mathrm V&lt;2\,\mathrm V\) 为可变电阻区。</p>
+  <p>20：一阶 RC 低通 \(f_H=1/(2\pi RC)\)；在截止频率处增益为通带的 \(1/\sqrt2\approx0.707\)，即下降 \(3\,\mathrm{dB}\)。</p>
+</div>
+
+<h2>三、计算与分析题（每题 10 分，共 60 分）</h2>
+
+<div class="sol">
+  <h3>21. 运算放大器电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 反相比例电路，反相端为虚地。\(A_v=-R_f/R_1=-20/10=-2\)。所以 \(v_o=-2\times0.5=-1.0\,\mathrm V\)。输入电阻 \(R_i\approx R_1=10\,\mathrm{k\Omega}\)。<span class="pts">（\(A_v\) 与 \(v_o\) 共 3 分，\(R_i\) 1 分）</span></p>
+    <p><strong>(2)</strong> 同相比例电路：\(A_v=1+R_f/R_1=1+30/10=4\)，\(v_o=4\times0.4=1.6\,\mathrm V\)。<span class="pts">（3 分）</span></p>
+    <p><strong>(3)</strong> 反相求和：\(v_o=-\left(\dfrac{R_f}{R_1}v_{I1}+\dfrac{R_f}{R_2}v_{I2}\right)=-\left(2\times0.2+1\times0.3\right)=-0.7\,\mathrm V\)。<span class="pts">（3 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>22. 二极管充电电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 理想二极管无正向压降，当 \(v_s(t)&gt;E=9\,\mathrm V\) 时 D 正向导通；\(v_s(t)\le9\,\mathrm V\) 时 D 截止。<span class="pts">（2 分）</span></p>
+    <p><strong>(2)</strong> 峰值出现在 \(v_s=21\,\mathrm V\) 时：\[I_{Dm}=\frac{V_{sm}-E}{R}=\frac{21-9}{200}=0.06\,\mathrm A=60\,\mathrm{mA}.\]<span class="pts">（4 分）</span></p>
+    <p><strong>(3)</strong> 当 \(v_s\) 到达负峰值 \(-21\,\mathrm V\) 时，二极管承受反向电压最大。以电池负极为参考：阳极电位为 \(-21\,\mathrm V\)，阴极电位为 \(+9\,\mathrm V\)，故 \[V_{RM}=E-(-V_{sm})=9+21=30\,\mathrm V.\]<span class="pts">（4 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>23. MOSFET 共源放大电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> \[g_m=2\sqrt{K_nI_{DQ}}=2\sqrt{1\times1}\,\mathrm{mS}=2\,\mathrm{mS}.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(2)</strong> 中频时电容短路。源极电阻 \(R_s\) 未被旁路，\[R_d\parallel R_L=12\parallel24=8\,\mathrm{k\Omega},\] \[A_v=-\frac{g_m(R_d\parallel R_L)}{1+g_mR_s}=-\frac{2\times8}{1+2\times1}=-\frac{16}{3}\approx-5.33.\]<span class="pts">（3 分）</span></p>
+    <p><strong>(3)</strong> 输入电阻 \(R_i\approx R_g=1\,\mathrm{M\Omega}\)，所以 \[A_{vs}=\frac{R_i}{R_i+R_{si}}A_v=\frac{1}{1+0.25}\times(-5.33)=0.8\times(-5.33)\approx-4.27.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(4)</strong> \(R_i\approx R_g=1\,\mathrm{M\Omega}\)；忽略沟道长度调制时，输出电阻 \(R_o\approx R_d=12\,\mathrm{k\Omega}\)。<span class="pts">（3 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>24. BJT 放大电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 直流通路中 \(v_s=0\)，发射极—基极回路：\[I_{EQ}\approx\frac{V_{EE}-V_{BEQ}}{R_e}=\frac{12-0.7}{5.6\,\mathrm{k\Omega}}\approx2.02\,\mathrm{mA}.\] 取 \(I_{CQ}\approx I_{EQ}\approx2.02\,\mathrm{mA}\)，\[I_{BQ}\approx\frac{I_{CQ}}{\beta}\approx20.2\,\mu\mathrm A.\] \[V_{CEQ}=V_{CC}-I_{CQ}R_c+V_{BEQ}\approx12-2.02\times3+0.7\approx6.65\,\mathrm V.\]<span class="pts">（4 分）</span></p>
+    <p><strong>(2)</strong> \[r_{be}=r_{bb'}+(1+\beta)\frac{V_T}{I_{EQ(\mathrm{mA})}}\,\Omega\approx200+101\times\frac{26}{2.02}\approx1.50\,\mathrm{k\Omega}.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(3)</strong> \[A_v=\frac{v_o}{v_s}=-\frac{\beta R_c}{r_{be}+(1+\beta)R_e}\approx-\frac{100\times3\,\mathrm{k\Omega}}{1.50\,\mathrm{k\Omega}+101\times5.6\,\mathrm{k\Omega}}\approx-0.53.\]<span class="pts">（2 分）</span></p>
+    <p><strong>(4)</strong> \[R_i=r_{be}+(1+\beta)R_e\approx1.50\,\mathrm{k\Omega}+565.6\,\mathrm{k\Omega}\approx567\,\mathrm{k\Omega},\] \[R_o\approx R_c=3\,\mathrm{k\Omega}.\]<span class="pts">（2 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>25. 反馈电路分析（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 源极电阻 \(R_s\) 是反馈元件，它把漏极电流（源极电流）的信息转换成反馈电压。<span class="pts">（2 分）</span></p>
+    <p><strong>(2)</strong> 反馈电压 \(v_f=i_dR_s\) 取自输出回路电流，属于<strong>电流反馈</strong>；输入信号在栅极，反馈信号在源极，二者以电压形式相减，属于<strong>串联反馈</strong>；\(v_f\) 使净输入 \(v_{gs}=v_i-v_f\) 减小，属于<strong>负反馈</strong>。故为<strong>电流串联负反馈</strong>。<span class="pts">（组态 2 分，依据 2 分）</span></p>
+    <p><strong>(3)</strong> 串联负反馈使输入电阻增大，电流负反馈使输出电阻增大；故 \(R_i\) 增大、\(R_o\) 增大。<span class="pts">（2 分）</span></p>
+    <p><strong>(4)</strong> \(R_s\) 增大，反馈电压增大，反馈加深；电压增益绝对值减小，增益稳定性提高。<span class="pts">（2 分）</span></p>
+  </div>
+</div>
+
+<div class="sol">
+  <h3>26. 正弦波振荡电路（10 分）</h3>
+  <div class="steps">
+    <p><strong>(1)</strong> 输出经串联 RC 接同相端、同相端经并联 RC 接地的网络是<strong>正反馈网络（选频网络）</strong>；\(R_f、R_1\) 构成的是<strong>电压串联负反馈网络</strong>。在 \(f_0=\dfrac1{2\pi RC}\) 处，RC 串并联网络相移为 \(0^\circ\)，反馈系数 \(\dot F=\dfrac13\)，即大小 \(F=1/3\)。<span class="pts">（3 分）</span></p>
+    <p><strong>(2)</strong> \[f_0=\frac1{2\pi RC}=\frac1{2\pi\times10^4\times10^{-8}}\approx1.59\times10^3\,\mathrm{Hz}\approx1.59\,\mathrm{kHz}.\]<span class="pts">（3 分）</span></p>
+    <p><strong>(3)</strong> 起振条件为 \(|AF|&gt;1\)，而 \(F=1/3\)，故 \(A&gt;3\)。又 \(A=1+R_f/R_1\)，所以 \[1+\frac{R_f}{R_1}&gt;3\Rightarrow R_f&gt;2R_1=10\,\mathrm{k\Omega}.\] 临界稳幅时 \(A=3\)、\(R_f=10\,\mathrm{k\Omega}\)；实际起振应略大于 \(10\,\mathrm{k\Omega}\)。<span class="pts">（4 分）</span></p>
+  </div>
+</div>
+
+<p class="foot no-print"><a href="mock-a-basic.html">← 返回试卷</a> · <a href="mock-b-medium.html">查看模拟卷 B（中等卷）</a></p>
+</body>
+</html>

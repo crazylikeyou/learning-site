@@ -1,0 +1,25 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[op amp] (op) at (5.2,0) {};
+  \coordinate (inp) at ([xshift=-3.8cm]op.-);
+  \draw (inp) node[left] {$v_i$} to[R=$R_1$] (op.-);
+  \draw (op.+) -- (op.+ |- 0,-1.6) node[ground] {};
+  % feedback: R2 parallel C
+  \coordinate (inv) at (op.-);
+  \coordinate (fbl) at ([yshift=1.8cm]inv);
+  \coordinate (fbr) at (op.out |- fbl);
+  \draw (inv) -- (fbl) to[R=$R_2$] (fbr) -- (op.out);
+  \coordinate (cbl) at ([yshift=0.9cm]fbl);
+  \coordinate (cbr) at ([yshift=0.9cm]fbr);
+  \draw (fbl) -- (cbl) to[C=$C$] (cbr) -- (fbr);
+  \draw (op.out) -- ++(1.2,0) node[right] {$v_o$};
+  \fill (inv) circle (1.4pt);
+  \fill (op.out) circle (1.4pt);
+  \node[above left=2pt] at (inv) {$v_-$};
+  \node[below left=2pt] at (op.+) {$v_+$};
+\end{circuitikz}
+\end{document}

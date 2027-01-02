@@ -1,0 +1,23 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[nmos] (M) at (4.4,1.6) {};
+  \draw (M.D) to[R=$R_d$] ++(0,1.8) node[above] {$+V_{DD}$};
+  \draw (M.S) to[R=$R_s$] ++(0,-1.6) node[ground] {};
+  % gate bias divider
+  \draw (M.G) -- (2.6,1.6) coordinate (g);
+  \draw (g) to[R=$R_{g1}$] ++(0,1.8) node[above] {$+V_{DD}$};
+  \draw (g) to[R=$R_{g2}$] ++(0,-1.6) node[ground] {};
+  % input and output coupling
+  \draw ([xshift=-3.2cm]g) node[left] {$v_i$} to[C=$C_1$] (g);
+  \draw (M.D) -- ++(1.2,0) to[C=$C_2$] ++(1.3,0) node[right] {$v_o$};
+  % body tied to source
+  \draw (M.B) -- ++(0.45,0) |- (M.S);
+  \fill (M.D) circle (1.4pt);
+  \fill (M.S) circle (1.4pt);
+  \fill (g) circle (1.4pt);
+\end{circuitikz}
+\end{document}

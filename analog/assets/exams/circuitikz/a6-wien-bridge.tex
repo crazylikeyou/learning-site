@@ -1,0 +1,31 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[op amp] (op) at (6,0) {};
+  % output
+  \draw (op.out) -- ++(1.2,0) coordinate (out) node[right] {$v_o$};
+  % negative feedback: Rf above, R1 from inverting node to ground
+  \coordinate (inv) at (op.-);
+  \coordinate (fbl) at ([yshift=1.7cm]inv);
+  \coordinate (fbr) at (op.out |- fbl);
+  \draw (inv) -- (fbl) to[R=$R_f$] (fbr) -- (op.out);
+  \draw (inv) -- ++(-1.5,0) coordinate (r1t) to[R=$R_1$] ++(0,-1.6) node[ground] {};
+  % positive feedback node below non-inverting input
+  \coordinate (P) at ($(op.+)+(0,-2.3)$);
+  \draw (op.+) -- (P);
+  % parallel RC from P to ground
+  \draw (P) to[R=$R$] ++(0,-1.55) node[ground] {};
+  \draw (P) -- ++(-1.2,0) coordinate (Pc) to[C=$C$] ++(0,-1.55) node[ground] {};
+  % series RC from output back to P
+  \coordinate (sr) at (out |- P);
+  \draw (out) -- (sr)
+    to[C=$C$] ($(sr)+(-2.2,0)$)
+    to[R=$R$] (P);
+  \fill (P) circle (1.5pt);
+  \fill (op.out) circle (1.5pt);
+  \fill (inv) circle (1.4pt);
+\end{circuitikz}
+\end{document}

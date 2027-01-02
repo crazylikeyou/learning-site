@@ -1,0 +1,24 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,sources/scale=0.80,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[nmos] (M) at (4.3,1.7) {};
+  \draw (M.D) -- ++(0,1.8) node[above] {$+V_{DD}$};
+  % gate resistor and input coupling
+  \draw (M.G) -- ++(-1.25,0) coordinate (g);
+  \draw (g) to[R=$R_G$] ++(0,-1.65) node[ground] {};
+  \draw ([xshift=-3.2cm]g) node[left] {$v_i$} to[C=$C_1$] (g);
+  % source current source and output coupling
+  \draw (M.S) to[I,l=$I$] ++(0,-1.9) node[below] {$-V_{SS}$};
+  \draw (M.S) -- ++(1.3,0) to[C=$C_2$] ++(1.35,0) coordinate (vo);
+  \draw (vo) -- ++(0.6,0) node[right] {$v_o$};
+  \draw (vo) to[R=$R_L$] ++(0,-1.6) node[ground] {};
+  \draw (M.B) -- ++(0.45,0) |- (M.S);
+  \draw[->] ($(M.S)+(0.55,-0.9)$) -- ++(0,-0.45);
+  \fill (M.S) circle (1.4pt);
+  \fill (g) circle (1.4pt);
+  \fill (vo) circle (1.4pt);
+\end{circuitikz}
+\end{document}

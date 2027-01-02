@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模拟电子技术基础 期末模拟卷 B（中等卷）</title>
+<link rel="stylesheet" href="../../_shared/css/course.css">
+<link rel="stylesheet" href="../../_shared/katex/katex.min.css">
+<script defer src="../../_shared/katex/katex.min.js"></script>
+<script defer src="../../_shared/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  renderMathInElement(document.body, {
+    delimiters: [
+      { left: "$$", right: "$$", display: true },
+      { left: "\\[", right: "\\]", display: true },
+      { left: "\\(", right: "\\)", display: false },
+      { left: "$", right: "$", display: false }
+    ],
+    throwOnError: false
+  });
+});
+</script>
+<style>
+  body { max-width: 52rem; }
+  .notice { margin: 1.4rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #faf7f1; font-size: .95rem; }
+  .q { margin: 1.8rem 0; }
+  .q .stem { font-weight: 600; }
+  ol.opts li { cursor: default; }
+  .fill { margin: 1.1rem 0; }
+  .blank { display: inline-block; min-width: 4.2rem; border-bottom: 1px solid #222; text-align: center; }
+  figure.fig { margin: 1rem auto; text-align: center; }
+  figure.fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; padding: .55rem; background: #fff; border: 1px solid var(--rule); }
+  figure.fig figcaption { margin-top: .35rem; color: var(--muted); font-size: .86rem; }
+  .wide img { max-width: 760px; }
+  .mid img { max-width: 620px; }
+  .narrow img { max-width: 470px; }
+  .foot { margin-top: 2.5rem; }
+  @media print {
+    body { max-width: none; padding: 0; font-size: 11.5pt; }
+    .no-print { display: none !important; }
+    .q, figure.fig { break-inside: avoid; }
+    figure.fig img { border: 0; }
+  }
+</style>
+</head>
+<body>
+<p class="back no-print"><a href="../">← 返回模电课程</a></p>
+
+<h1>模拟电子技术基础 期末模拟卷 B（中等卷）</h1>
+<p class="sub">覆盖课程第 1–10 章 · 满分 100 分 · 建议用时 120 分钟</p>
+<p class="meta">闭卷 · 可使用计算器 · 第 6、7、9 章以概念为主</p>
+
+<div class="notice">
+  <strong>答题说明：</strong>未特别说明时，运算放大器按理想运放处理；二极管按题目指定模型处理；电容对中频交流信号视为短路、直流开路。计算题写出关键公式和必要步骤，数值保留 3 位有效数字。
+  <span class="no-print"><br><a href="mock-b-medium-answers.html">做完后点这里核对参考答案与评分标准</a></span>
+</div>
+
+<h2>一、选择题（每题 2 分，共 20 分）</h2>
+
+<div class="q"><p class="stem">1. 某电压放大电路空载电压增益为 1000，输出电阻 \(R_o=1\,\mathrm{k\Omega}\)。接上 \(R_L=1\,\mathrm{k\Omega}\) 的负载后，实际电压增益约为（　）。</p>
+<ol class="opts">
+  <li>A. 250</li>
+  <li>B. 500</li>
+  <li>C. 1000</li>
+  <li>D. 2000</li>
+</ol></div>
+
+<div class="q"><p class="stem">2. 某同相比例放大电路的闭环电压增益为 10，运放电源电压为 \(\pm12\,\mathrm V\)。若输入 \(v_i=1.5\,\mathrm V\)，则输出电压约为（　）。</p>
+<ol class="opts">
+  <li>A. \(+15\,\mathrm V\)</li>
+  <li>B. \(+12\,\mathrm V\)</li>
+  <li>C. \(-12\,\mathrm V\)</li>
+  <li>D. \(0\,\mathrm V\)</li>
+</ol></div>
+
+<div class="q"><p class="stem">3. 二极管的小信号电阻 \(r_d=V_T/I_{DQ}\)。当静态电流 \(I_{DQ}\) 增大时，\(r_d\) 将（　）。</p>
+<ol class="opts">
+  <li>A. 增大</li>
+  <li>B. 减小</li>
+  <li>C. 不变</li>
+  <li>D. 先增大后减小</li>
+</ol></div>
+
+<div class="q"><p class="stem">4. N 沟道增强型 MOSFET 的 \(V_{TN}=1\,\mathrm V\)，\(K_n=1\,\mathrm{mA/V^2}\)，已知工作在饱和区且 \(v_{GS}=3\,\mathrm V\)，则 \(i_D\) 约为（　）。（饱和区 \(i_D=K_n(v_{GS}-V_{TN})^2\)）</p>
+<ol class="opts">
+  <li>A. \(1\,\mathrm{mA}\)</li>
+  <li>B. \(2\,\mathrm{mA}\)</li>
+  <li>C. \(4\,\mathrm{mA}\)</li>
+  <li>D. \(8\,\mathrm{mA}\)</li>
+</ol></div>
+
+<div class="q"><p class="stem">5. 某 NPN 型 BJT 测得 \(V_B=2.7\,\mathrm V\)，\(V_E=2.0\,\mathrm V\)，\(V_C=6.0\,\mathrm V\)，则它工作在（　）。</p>
+<ol class="opts">
+  <li>A. 截止区</li>
+  <li>B. 放大区</li>
+  <li>C. 饱和区</li>
+  <li>D. 反向放大区</li>
+</ol></div>
+
+<div class="q"><p class="stem">6. 某放大电路的中频电压增益为 \(60\,\mathrm{dB}\)。若它具有单时间常数低通幅频特性，则在上限截止频率 \(f_H\) 处的电压增益约为（　）。</p>
+<ol class="opts">
+  <li>A. \(54\,\mathrm{dB}\)</li>
+  <li>B. \(57\,\mathrm{dB}\)</li>
+  <li>C. \(60\,\mathrm{dB}\)</li>
+  <li>D. \(63\,\mathrm{dB}\)</li>
+</ol></div>
+
+<div class="q"><p class="stem">7. 关于模拟集成电路中的电流源，下列说法正确的是（　）。</p>
+<ol class="opts">
+  <li>A. 直流电阻和交流等效电阻都很小</li>
+  <li>B. 交流等效电阻很大，可作有源负载以提高电压增益</li>
+  <li>C. 只能作负载，不能提供直流偏置</li>
+  <li>D. 交流等效电阻为零</li>
+</ol></div>
+
+<div class="q"><p class="stem">8. 某放大电路引入电压串联负反馈，则输入电阻 \(R_i\) 和输出电阻 \(R_o\) 的变化通常为（　）。</p>
+<ol class="opts">
+  <li>A. \(R_i\) 增大、\(R_o\) 减小</li>
+  <li>B. \(R_i\) 减小、\(R_o\) 增大</li>
+  <li>C. \(R_i、R_o\) 都增大</li>
+  <li>D. \(R_i、R_o\) 都减小</li>
+</ol></div>
+
+<div class="q"><p class="stem">9. 丁类（D 类）功率放大电路效率较高的主要原因是功率管工作在（　）。</p>
+<ol class="opts">
+  <li>A. 甲类线性放大状态</li>
+  <li>B. 乙类线性放大状态</li>
+  <li>C. 开关状态</li>
+  <li>D. 小信号线性状态</li>
+</ol></div>
+
+<div class="q"><p class="stem">10. 滞回比较器中引入正反馈的主要作用是（　）。</p>
+<ol class="opts">
+  <li>A. 提高线性电压增益</li>
+  <li>B. 产生两个不同的门限电压，提高抗干扰能力</li>
+  <li>C. 使输出电压与输入电压始终成正比</li>
+  <li>D. 消除电源电压的影响</li>
+</ol></div>
+
+<h2>二、填空题（每空 1 分，共 20 分）</h2>
+
+<div class="fill">11. 某电压放大电路空载电压增益为 1000，输出电阻 \(R_o=2\,\mathrm{k\Omega}\)。接上 \(R_L=2\,\mathrm{k\Omega}\) 后，实际电压增益为<span class="blank">　</span>，用分贝表示为<span class="blank">　</span>\(\mathrm{dB}\)。</div>
+
+<div class="fill">12. 反相比例运算电路 \(R_1=20\,\mathrm{k\Omega}\)，\(R_f=100\,\mathrm{k\Omega}\)，输入 \(v_i=-0.1\,\mathrm V\)，则 \(v_o=\)<span class="blank">　</span>\(\mathrm V\)；若运放电源为 \(\pm15\,\mathrm V\)，输出是否饱和：<span class="blank">　</span>（是/否）。</div>
+
+<div class="fill">13. 室温下 \(V_T=26\,\mathrm{mV}\)，二极管静态电流 \(I_{DQ}=2\,\mathrm{mA}\)，则小信号电阻 \(r_d\approx\)<span class="blank">　</span>\(\Omega\)；若 \(I_{DQ}\) 增大到 \(4\,\mathrm{mA}\)，\(r_d\) 将变<span class="blank">　</span>（大/小）。</div>
+
+<div class="fill">14. N 沟道增强型 MOSFET 的 \(V_{TN}=1\,\mathrm V\)，\(K_n=1\,\mathrm{mA/V^2}\)，\(v_{GS}=4\,\mathrm V\)。若工作在饱和区，则 \(i_D=\)<span class="blank">　</span>\(\mathrm{mA}\)；若此时 \(v_{DS}=1\,\mathrm V\)，则实际工作在<span class="blank">　</span>区。</div>
+
+<div class="fill">15. NPN 型 BJT 工作在放大区，\(\beta=120\)，\(I_B=25\,\mu\mathrm A\)，则 \(I_C=\)<span class="blank">　</span>\(\mathrm{mA}\)，\(I_E=\)<span class="blank">　</span>\(\mathrm{mA}\)。</div>
+
+<div class="fill">16. 单时间常数 RC 高通电路的下限截止频率 \(f_L=\)<span class="blank">　</span>（用 \(R、C\) 表示）；当 \(f=f_L\) 时，电压增益幅度比中频值下降<span class="blank">　</span>\(\mathrm{dB}\)。</div>
+
+<div class="fill">17. 差分放大电路两输入电压 \(u_{I1}=8\,\mathrm{mV}\)，\(u_{I2}=2\,\mathrm{mV}\)，双端输出差模电压增益 \(A_{ud}=200\)，共模抑制比很大。则 \(u_{id}=\)<span class="blank">　</span>\(\mathrm{mV}\)，双端输出电压 \(u_o\approx\)<span class="blank">　</span>\(\mathrm{mV}\)。</div>
+
+<div class="fill">18. 某电压串联负反馈放大电路的反馈系数 \(F=0.02\)，在深度负反馈条件下闭环电压增益 \(A_{uf}\approx\)<span class="blank">　</span>；若开环增益因温度变化下降 20%，闭环增益基本<span class="blank">　</span>（不变/下降 20%）。</div>
+
+<div class="fill">19. 甲类功率放大电路的功率管在整个信号周期内都<span class="blank">　</span>；甲乙类功率放大电路通过给功率管加很小的正向偏置来减小<span class="blank">　</span>失真。</div>
+
+<div class="fill">20. 理想运放构成的文氏桥正弦波振荡电路中，RC 串并联网络在振荡频率处的反馈系数大小 \(F=\)<span class="blank">　</span>；为满足起振条件，同相放大器电压增益应满足 \(A&gt;\)<span class="blank">　</span>。</div>
+
+<h2>三、计算与分析题（每题 10 分，共 60 分）</h2>
+
+<div class="q">
+  <p class="stem">21.（10 分）同相输入加法电路</p>
+  <figure class="fig mid"><img src="../assets/exams/circuitikz/b1-noninverting-sum.png" alt="运放电压跟随器与三个输入电阻组成的同相求和电路"><figcaption>图 B1</figcaption></figure>
+  <p>图 B1 中 A 为理想运放，输出端直接与反相输入端相连；三个输入电压 \(v_{I1}、v_{I2}、v_{I3}\) 分别经 \(R_1、R_2、R_3\) 接到同相输入端 P。</p>
+  <p>(1) 证明输出电压为
+  \[
+  v_o=\frac{R_2R_3v_{I1}+R_1R_3v_{I2}+R_1R_2v_{I3}}{R_1R_2+R_2R_3+R_3R_1}.
+  \]
+  （4 分）</p>
+  <p>(2) 若 \(R_1=10\,\mathrm{k\Omega}\)，\(R_2=R_3=20\,\mathrm{k\Omega}\)，\(v_{I1}=1\,\mathrm V\)，\(v_{I2}=2\,\mathrm V\)，\(v_{I3}=4\,\mathrm V\)，求 \(v_o\)。（3 分）</p>
+  <p>(3) 若 \(R_1=R_2=R_3=R\)，该电路实现什么运算？当 \(v_{I1}=1\,\mathrm V\)，\(v_{I2}=2\,\mathrm V\)，\(v_{I3}=3\,\mathrm V\) 时求 \(v_o\)。（3 分）</p>
+</div>
+
+<div class="q">
+  <p class="stem">22.（10 分）二极管限幅电路与波形</p>
+  <figure class="fig mid"><img src="../assets/exams/circuitikz/b2-diode-ramp.png" alt="电阻R1、理想二极管D、电阻R2和参考电压E组成的二极管电路"><figcaption>图 B2</figcaption></figure>
+  <p>图 B2 中，\(R_1=300\,\Omega\)，\(R_2=600\,\Omega\)，\(E=4\,\mathrm V\)，D 为理想二极管。输入电压 \(v_I(t)\) 在 \(0\le t\le6\,\mathrm{ms}\) 内由 0 线性上升到 \(12\,\mathrm V\)，之后重复。</p>
+  <p>(1) 判断二极管在什么条件下导通，并分别写出截止、导通时 \(v_O(t)\) 与 \(v_I(t)\) 的关系。（4 分）</p>
+  <p>(2) 画出 \(0\le t\le6\,\mathrm{ms}\) 内的 \(v_O(t)\) 波形，标出转折时刻和终止值。（3 分）</p>
+  <p>(3) 若二极管改用恒压降模型 \(V_D=0.7\,\mathrm V\)，重新求导通转折时刻及 \(t=6\,\mathrm{ms}\) 时的输出电压。（3 分）</p>
+</div>
+
+<div class="q">
+  <p class="stem">23.（10 分）分压式偏置共射放大电路</p>
+  <figure class="fig wide"><img src="../assets/exams/circuitikz/b3-bjt-ce-divider.png" alt="分压式偏置、发射极电阻并联旁路电容的NPN共射放大电路"><figcaption>图 B3</figcaption></figure>
+  <p>图 B3 中，\(V_{CC}=12\,\mathrm V\)，\(R_{b1}=60\,\mathrm{k\Omega}\)，\(R_{b2}=30\,\mathrm{k\Omega}\)，\(R_c=3\,\mathrm{k\Omega}\)，\(R_e=2\,\mathrm{k\Omega}\)，\(R_L=6\,\mathrm{k\Omega}\)。BJT 的 \(\beta=100\)，\(V_{BEQ}=0.7\,\mathrm V\)，\(r_{bb'}=200\,\Omega\)，\(V_T=26\,\mathrm{mV}\)，忽略 Early 效应。电容对中频交流信号视为短路。</p>
+  <p>(1) 用戴维南等效法估算静态工作点 \(I_{BQ}、I_{CQ}、V_{CEQ}\)。（4 分）</p>
+  <p>(2) 求 \(r_{be}\)。（2 分）</p>
+  <p>(3) 求中频电压增益 \(A_v=v_o/v_i\)、输入电阻 \(R_i\) 和输出电阻 \(R_o\)（不含 \(R_L\)）。（4 分）</p>
+</div>
+
+<div class="q">
+  <p class="stem">24.（10 分）源极跟随器</p>
+  <figure class="fig wide"><img src="../assets/exams/circuitikz/b4-source-follower.png" alt="恒流源偏置的NMOS源极跟随器"><figcaption>图 B4</figcaption></figure>
+  <p>图 B4 中，NMOS 管已工作在饱和区。已知 \(V_{DD}=V_{SS}=5\,\mathrm V\)，\(R_G=1\,\mathrm{M\Omega}\)，\(I=1\,\mathrm{mA}\)，\(R_L=3\,\mathrm{k\Omega}\)，\(K_n=1\,\mathrm{mA/V^2}\)，\(V_{TN}=1.2\,\mathrm V\)，\(\lambda=0\)。电容对中频交流信号视为短路。</p>
+  <p>(1) 指出该电路属于哪种放大组态，并说明为什么常把它用作输出缓冲级。（2 分）</p>
+  <p>(2) 求跨导 \(g_m=2\sqrt{K_nI_{DQ}}\) 的数值。（2 分）</p>
+  <p>(3) 求小信号电压增益 \(A_v=v_o/v_i\)。（3 分）</p>
+  <p>(4) 求输入电阻 \(R_i\) 和输出电阻 \(R_o\)（不含 \(R_L\)）。（3 分）</p>
+</div>
+
+<div class="q">
+  <p class="stem">25.（10 分）反馈极性判断与改正</p>
+  <figure class="fig mid"><img src="../assets/exams/circuitikz/b5-positive-feedback.png" alt="输入接反相端、反馈网络接同相端的运放电路"><figcaption>图 B5</figcaption></figure>
+  <p>某同学想设计一个电压增益约为 100 的同相放大电路，连成了图 B5。图中运放为理想运放，\(R_f=99\,\mathrm{k\Omega}\)，\(R_1=1\,\mathrm{k\Omega}\)，供电电压为 \(\pm15\,\mathrm V\)。</p>
+  <p>(1) 图 B5 能否稳定实现电压增益约为 100 的同相放大？为什么？（3 分）</p>
+  <p>(2) 为改成电压串联负反馈电路，应如何改动连线？（2 分）</p>
+  <p>(3) 改正后，在深度负反馈条件下求闭环电压增益 \(A_{uf}\)，并定性说明输入电阻、输出电阻相对开环时的变化。（3 分）</p>
+  <p>(4) 若要闭环电压增益为 50 且保持 \(R_1=1\,\mathrm{k\Omega}\)，\(R_f\) 应取多少？（2 分）</p>
+</div>
+
+<div class="q">
+  <p class="stem">26.（10 分）一阶有源滤波电路</p>
+  <figure class="fig narrow"><img src="../assets/exams/circuitikz/b6-active-lowpass.png" alt="反相输入一阶有源低通滤波电路"><figcaption>图 B6</figcaption></figure>
+  <p>图 B6 中运放为理想运放，\(R_1=10\,\mathrm{k\Omega}\)，\(R_2=20\,\mathrm{k\Omega}\)，\(C=0.01\,\mu\mathrm F\)。</p>
+  <p>(1) 判断该电路是哪种类型的滤波器。（2 分）</p>
+  <p>(2) 推导传递函数 \(A_v(s)=V_o(s)/V_i(s)\)，并写出 \(s=j\omega\) 时的表达式。（4 分）</p>
+  <p>(3) 求通带电压增益 \(A_{vM}\)、截止角频率 \(\omega_c\) 和截止频率 \(f_c\)。（2 分）</p>
+  <p>(4) 当输入频率等于 \(f_c\) 时，输出幅度相对通带下降多少分贝？（2 分）</p>
+</div>
+
+<p class="foot no-print"><a href="mock-b-medium-answers.html">参考答案与评分标准 →</a> · <a href="mock-a-basic.html">上一套：模拟卷 A（基础卷） →</a></p>
+</body>
+</html>

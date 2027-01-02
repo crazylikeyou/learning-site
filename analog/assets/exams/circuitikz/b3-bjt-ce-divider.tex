@@ -1,0 +1,26 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\usetikzlibrary{calc}
+\ctikzset{resistors/scale=0.78,capacitors/scale=0.75,bipoles/length=1.15cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \node[npn] (Q) at (4.4,1.6) {};
+  % collector resistor and output coupling
+  \draw (Q.C) to[R=$R_c$] ++(0,2.1) node[above] {$+V_{CC}$};
+  \draw (Q.C) -- ++(1.4,0) to[C=$C_2$] ++(1.4,0) coordinate (vo);
+  \draw (vo) -- ++(0.6,0) node[right] {$v_o$};
+  \draw (vo) to[R=$R_L$] ++(0,-1.7) node[ground] {};
+  % base divider and input coupling
+  \draw (Q.B) -- ++(-1.7,0) coordinate (B);
+  \draw (B) to[R=$R_{b1}$] ++(0,2.1) node[above] {$+V_{CC}$};
+  \draw (B) to[R=$R_{b2}$] ++(0,-1.7) node[ground] {};
+  \draw ([xshift=-3.3cm]B) node[left] {$v_i$} to[C=$C_1$] (B);
+  % emitter resistor and bypass capacitor
+  \draw (Q.E) to[R=$R_e$] ++(0,-1.7) node[ground] {};
+  \draw (Q.E) -- ++(1.0,0) to[C=$C_e$] ++(0,-1.7) node[ground] {};
+  \fill (Q.C) circle (1.4pt);
+  \fill (Q.E) circle (1.4pt);
+  \fill (B) circle (1.4pt);
+  \fill (vo) circle (1.4pt);
+\end{circuitikz}
+\end{document}

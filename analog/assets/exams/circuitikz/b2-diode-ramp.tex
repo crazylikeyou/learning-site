@@ -1,0 +1,16 @@
+\documentclass[border=10pt]{standalone}
+\usepackage[european,american voltages,american inductors,american currents]{circuitikz}
+\ctikzset{resistors/scale=0.80,diodes/scale=0.86,sources/scale=0.82,bipoles/length=1.18cm}
+\begin{document}
+\begin{circuitikz}[line width=0.8pt]
+  \draw (0,3) to[V,l=$v_I(t)$] (0,0);
+  \draw (0,3) to[R=$R_1$] (2.5,3)
+    to[D=$D$] (4.4,3)
+    -- (5.2,3);
+  \draw (5.2,3) to[R=$R_2$] ++(0,-1.25)
+    to[V,l_=$E$] ++(0,-1.25) node[ground] {};
+  \draw (0,0) node[ground] {};
+  \draw (5.2,3) -- ++(0.9,0) node[right] {$v_O(t)$};
+  \fill (5.2,3) circle (1.5pt);
+\end{circuitikz}
+\end{document}
